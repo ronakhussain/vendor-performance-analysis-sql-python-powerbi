@@ -185,7 +185,7 @@ using Microsoft Power BI Desktop.
 For queries, suggestions, or collaboration, feel free to connect:
 
 - **LinkedIn:** [linkedin.com/in/ironak1010](https://www.linkedin.com/in/ironak1010)
-- **GitHub:** [github.com/ironak1010](https://github.com/ironak1010)
+- **GitHub:** [ronakhussain](https://github.com/ronakhussain)
 
 ---
 
